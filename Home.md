@@ -2,6 +2,6 @@
 
 ## Preparations
 * set up an **GIT** account
-* set up an** Docker Hub** account
-* set up an** SAP BTP (trial)** account
+* set up an ** Docker Hub** account
+* set up an ** SAP BTP (trial)** account
 

@@ -12,6 +12,8 @@
 * docker load --input fedora.tar
 ## Rename image
 * docker tag dataliquid/was_liberty:javaee7 123pl1794/dgcs
+## Docker Login
+docker login
 ## Push Docker image
 * docker push 123pl1794/dgcs
 
